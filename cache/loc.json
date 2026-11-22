@@ -97,7 +97,7 @@
   "wmasfoe/homebrew-tap": {
     "added": 5,
     "deleted": 5,
-    "oid": "b3141ce1cbf3b89e3990e2e3f64d1e5175e383ec"
+    "oid": "5d99dddc8c5a61911eed14111b9670afe17a62db"
   },
   "wmasfoe/learn-nextv14": {
     "added": 3008,
@@ -110,9 +110,9 @@
     "oid": "7019edbe7ff37b32160b4f87f47a4d58eeac9f9c"
   },
   "wmasfoe/md-editor": {
-    "added": 443533,
-    "deleted": 122434,
-    "oid": "0cb6a5c1deb19856fecfd8a1ff69a11a457d193a"
+    "added": 454621,
+    "deleted": 123610,
+    "oid": "edfa4157c576d44579556549a7e1f6ae6086318c"
   },
   "wmasfoe/mdx-components-repo": {
     "added": 5741,
@@ -245,8 +245,8 @@
     "oid": "40d401210ea0b03b7cec03f6a0eee7951f42fb03"
   },
   "wmasfoe/wmasfoe": {
-    "added": 7548,
-    "deleted": 3151,
-    "oid": "b3ad835cc7443464651901fd7fb94781159f962e"
+    "added": 7577,
+    "deleted": 3176,
+    "oid": "7dccf85e64c837cd52002927a05be0ba55aff3eb"
   }
 }

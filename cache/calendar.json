@@ -1,43 +1,6 @@
 {
- "total": 2798,
+ "total": 2816,
  "weeks": [
-  [
-   {
-    "date": "2025-11-16",
-    "count": 3,
-    "level": 1
-   },
-   {
-    "date": "2025-11-17",
-    "count": 5,
-    "level": 1
-   },
-   {
-    "date": "2025-11-18",
-    "count": 11,
-    "level": 1
-   },
-   {
-    "date": "2025-11-19",
-    "count": 9,
-    "level": 1
-   },
-   {
-    "date": "2025-11-20",
-    "count": 3,
-    "level": 1
-   },
-   {
-    "date": "2025-11-21",
-    "count": 5,
-    "level": 1
-   },
-   {
-    "date": "2025-11-22",
-    "count": 5,
-    "level": 1
-   }
-  ],
   [
    {
     "date": "2025-11-23",
@@ -1958,9 +1921,22 @@
    },
    {
     "date": "2026-11-21",
-    "count": 17,
+    "count": 18,
     "level": 2
    }
+  ],
+  [
+   {
+    "date": "2026-11-22",
+    "count": 17,
+    "level": 2
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ]
 }
