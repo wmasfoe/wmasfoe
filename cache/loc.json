@@ -120,9 +120,9 @@
     "oid": "7019edbe7ff37b32160b4f87f47a4d58eeac9f9c"
   },
   "wmasfoe/md-editor": {
-    "added": 503550,
-    "deleted": 129311,
-    "oid": "ebd7af217f7b2b76146668c6df2707bd34fc1f2f"
+    "added": 503558,
+    "deleted": 129320,
+    "oid": "9c0e9cac05c0bcca93cd8a9bb0f7a327b020962f"
   },
   "wmasfoe/mdx-components-repo": {
     "added": 5741,
@@ -255,8 +255,8 @@
     "oid": "40d401210ea0b03b7cec03f6a0eee7951f42fb03"
   },
   "wmasfoe/wmasfoe": {
-    "added": 8050,
-    "deleted": 3655,
-    "oid": "4129e033b7fa7f0e1548e5391287d8816793ad07"
+    "added": 8080,
+    "deleted": 3681,
+    "oid": "91d0226f8c5237c66055429e78bfde7c90174427"
   }
 }
