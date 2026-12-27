@@ -60,9 +60,9 @@
     "oid": "6715b75a83801dadb9652aa439aafcc310ba6f62"
   },
   "wmasfoe/downloads": {
-    "added": 20778,
-    "deleted": 47,
-    "oid": "499bf3533b2b88e940becc83939cb5bbcdf0ce31"
+    "added": 38158,
+    "deleted": 6878,
+    "oid": "cc649425f19dd6d4278a86f9a2b8812de1c02d06"
   },
   "wmasfoe/form": {
     "added": 2513,
@@ -102,7 +102,7 @@
   "wmasfoe/homebrew-tap": {
     "added": 5,
     "deleted": 5,
-    "oid": "8c221516df40e0c9eef7b65d508fa4da273e1961"
+    "oid": "d09390944f2efae4081afde4ef0213191e2b7786"
   },
   "wmasfoe/interview-example": {
     "added": 20600,
@@ -120,9 +120,9 @@
     "oid": "7019edbe7ff37b32160b4f87f47a4d58eeac9f9c"
   },
   "wmasfoe/md-editor": {
-    "added": 666487,
-    "deleted": 141123,
-    "oid": "28136e3c0461cad6feca712c5be061fe68e344c5"
+    "added": 718251,
+    "deleted": 150533,
+    "oid": "243c566d9ceaede3b0012fb1e487bba3fae239a4"
   },
   "wmasfoe/mdx-components-repo": {
     "added": 5741,
@@ -255,8 +255,8 @@
     "oid": "40d401210ea0b03b7cec03f6a0eee7951f42fb03"
   },
   "wmasfoe/wmasfoe": {
-    "added": 8718,
-    "deleted": 4311,
-    "oid": "36ce3856e657ce987dde9047d65085823244d4ef"
+    "added": 8743,
+    "deleted": 4332,
+    "oid": "eebdadaf83a64416646d485592694e2ba8869e0f"
   }
 }
